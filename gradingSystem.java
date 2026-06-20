@@ -6,7 +6,7 @@ public class gradingSystem{
     System.out.println("===Welcome to the Student Grading System===");
 
     System.out.print("Enter Filipino grade: ");
-double fil = sc.nextDouble();
+    double fil = sc.nextDouble();
     sc.nextLine();
 
     System.out.print("Enter Math grade: ");
